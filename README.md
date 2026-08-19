@@ -1,4 +1,5 @@
 🚀 AWS Highly Available Web Application Deployment
+
 A resilient, containerized web infrastructure on AWS featuring custom VPC networking, Docker Compose orchestration, automated shell deployments, and S3-backed disaster recovery.
 
 ---
@@ -48,7 +49,7 @@ Amazon EC2                 -	Ubuntu virtual server for running the application
 Amazon EBS                 -	Persistent block storage for the EC2 server
 Amazon S3                  -	Cloud storage for application and configuration backups
 AWS IAM                    -	Secure, keyless EC2-to-S3 access via IAM Role
-Docker	                   - Containerizing the Nginx web application
+Docker	                   -    Containerizing the Nginx web application
 Docker Compose             -	Single-command container deployment and orchestration
 Nginx                      -	High-performance web server and reverse proxy
 Ubuntu Linux               -	Server operating system and runtime environment
